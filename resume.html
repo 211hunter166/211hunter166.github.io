@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vikas Yadav — Resume</title>
+  <style>
+    :root {
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #cbd5e1;
+      --accent: #2563eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--text);
+      background: #f8fafc;
+      line-height: 1.45;
+    }
+    .toolbar {
+      max-width: 860px;
+      margin: 1.25rem auto 0;
+      padding: 0 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      font-weight: 600;
+      font-size: 0.875rem;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .page {
+      max-width: 860px;
+      margin: 1rem auto 2.5rem;
+      background: #fff;
+      padding: 2.25rem 2.5rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    header {
+      border-bottom: 2px solid var(--text);
+      padding-bottom: 0.75rem;
+      margin-bottom: 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    h1 { margin: 0 0 0.2rem; font-size: 1.75rem; letter-spacing: 0.02em; }
+    .subtitle { font-size: 0.95rem; color: var(--muted); }
+    .contact {
+      font-size: 0.88rem;
+      color: var(--muted);
+      text-align: right;
+    }
+    .contact a { color: var(--accent); text-decoration: none; }
+    h2 {
+      font-size: 0.92rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.2rem;
+      margin: 1.2rem 0 0.6rem;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+      margin-bottom: 0.5rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 0.3rem 0.5rem;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    th { color: var(--muted); font-weight: 600; }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      font-weight: 600;
+      margin-top: 0.6rem;
+      font-size: 0.94rem;
+    }
+    .sub { color: var(--muted); font-weight: 500; font-size: 0.86rem; }
+    ul { margin: 0.3rem 0 0.65rem; padding-left: 1.2rem; font-size: 0.89rem; }
+    li { margin-bottom: 0.2rem; }
+    @media (max-width: 640px) {
+      .contact { text-align: left; }
+      .page { padding: 1.5rem; }
+    }
+    @media print {
+      body { background: #fff; }
+      .toolbar { display: none; }
+      .page { margin: 0; border: none; padding: 0; max-width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="index.html" class="btn">← Back to Portfolio</a>
+    <button type="button" class="btn btn-primary" onclick="window.print()">Print / Save as PDF</button>
+  </div>
+
+  <main class="page">
+    <header>
+      <div>
+        <h1>VIKAS YADAV</h1>
+        <div class="subtitle">Computer Science and Engineering · Indian Institute of Technology Kanpur</div>
+      </div>
+      <div class="contact">
+        <a href="mailto:vikasvishal76@gmail.com">vikasvishal76@gmail.com</a><br />
+        +91-8299342207 ·
+        <a href="https://www.linkedin.com/in/vikas-yadav-676868225/" target="_blank" rel="noopener noreferrer">LinkedIn</a> ·
+        <a href="https://github.com/211hunter166" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Education</h2>
+      <table>
+        <thead>
+          <tr><th>Year</th><th>Degree / Certificate</th><th>Institute</th><th>CPI / %</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>2021 – 2025</td><td>Bachelors in Technology (CSE)</td><td>Indian Institute of Technology Kanpur</td><td>8.4 / 10</td></tr>
+          <tr><td>2021</td><td>CBSE (XII)</td><td>Sant Atulanand Convent School, Varanasi</td><td>95%</td></tr>
+          <tr><td>2019</td><td>CBSE (X)</td><td>Sant Atulanand Convent School, Varanasi</td><td>97.4%</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Scholastic Achievements</h2>
+      <ul>
+        <li><strong>All India Rank 892</strong> in Joint Entrance Examination (JEE Advanced) among 2.5 lakh candidates (2021).</li>
+        <li><strong>All India Rank 2024</strong> in Joint Entrance Examination (JEE Mains) among 1.2 million students (2021).</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Work Experience</h2>
+      <div class="row">
+        <span>ORACLE — Application Developer</span>
+        <span class="sub">July '25 – Ongoing · Bangalore</span>
+      </div>
+      <ul>
+        <li>Engineered an autonomous workflow within AI Agent Studio, defining stateful logic, secure API tool integration, and multi-step validation protocols for self-healing financial system operations.</li>
+        <li>Engineered and integrated a Java-based, LLM-powered Intent Classifier as a JAX-RS REST API to serve as the core component for routing all incoming user requests.</li>
+      </ul>
+
+      <div class="row">
+        <span>ORACLE — Application Developer Intern</span>
+        <span class="sub">May '24 – Jul '24 · Bangalore</span>
+      </div>
+      <ul>
+        <li>Implemented LLMs and Transformer-based models for automatic processing of recommendation feedback data.</li>
+        <li>Performed sentiment analysis, keyword extraction, and statistical analysis using in-house FusionAI tools to derive actionable insights and integrate seamlessly with the application.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Key Projects</h2>
+      <div class="row">
+        <span>Algorithms for Spatial Transcriptomics (Prof. Hamim Zafar)</span>
+        <span class="sub">Aug '24 – Nov '24</span>
+      </div>
+      <ul>
+        <li>Simulated spatial multi-omics datasets using non-negative spatial factorization and benchmarked SpatialGlue, StaGate, GemVAE, and TotalVI on DLPFC Brain and Lymph Node datasets.</li>
+        <li>Introduced Info-NCE contrastive learning in GemVAE, achieving up to 10% better spatial and multi-omics integration accuracy (AMI 0.33, NMI 0.34).</li>
+      </ul>
+
+      <div class="row">
+        <span>Python to x86 Compiler (Prof. Swarnendu Biswas)</span>
+        <span class="sub">Jan '24 – Apr '24</span>
+      </div>
+      <ul>
+        <li>Developed a compiler for a static subset of Python generating x86-64 code (Flex, Bison, register allocation, strings, classes, multi-level inheritance, error handling).</li>
+      </ul>
+
+      <div class="row">
+        <span>gemOS (Prof. Debadatta Mishra)</span>
+        <span class="sub">Aug '23 – Nov '23</span>
+      </div>
+      <ul>
+        <li>Implemented user-space strace, lazy allocation page-fault handlers (<code>mmap</code>, <code>mprotect</code>, <code>munmap</code>), and copy-on-write <code>fork</code> for 4-level page tables.</li>
+      </ul>
+
+      <div class="row">
+        <span>SURGE-IITK — Legal Sentence Boundary Detection (Dr. Ashutosh Modi)</span>
+        <span class="sub">May '23 – Jul '23</span>
+      </div>
+      <ul>
+        <li>Built CNN, LSTM, and BiLSTM models for legal SBD achieving 0.84 F1 (vs. 0.72 SpaCy) and curated 50+ annotated Indian legal texts.</li>
+      </ul>
+
+      <div class="row">
+        <span>VolksMarkt (Prof. Indranil Saha) · CSE-Bubble · FPGA Blockchain</span>
+        <span class="sub">2022 – 2023</span>
+      </div>
+      <ul>
+        <li>Built full-stack campus marketplace (ReactJS, Django, SQLite); designed MIPS-32 single-cycle processor in Verilog; implemented FPGA KVS with Cuckoo hashing &amp; UART.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <p style="margin:0; font-size:0.89rem;">
+        <strong>Core Competencies:</strong> ML, NLP, MCP, Development<br />
+        <strong>Languages &amp; Libraries:</strong> C, C++, Python, JavaScript, Bash, SQL, Verilog, MIPS Assembly, STL, Pandas, NumPy, Java<br />
+        <strong>Web:</strong> HTML, CSS, ReactJS, NodeJS, Django, SQLite<br />
+        <strong>Software / Tools:</strong> Git, Anaconda, Jupyter, Xilinx, LaTeX
+      </p>
+    </section>
+  </main>
+</body>
+</html>
